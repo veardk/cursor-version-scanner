@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.32.25",
+      "date": "2026-12-02",
+      "build_id": "d3b7354f6e7809088c6623719f50cfbdf33a048f",
+      "downloads": {
+        "mac": {
+          "universal": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/darwin/universal/GrokBuild-darwin-universal.dmg",
+          "x64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/darwin/x64/GrokBuild-darwin-x64.dmg",
+          "arm64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/darwin/arm64/GrokBuild-darwin-arm64.dmg"
+        },
+        "windows": {
+          "x64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/win32/x64/system-setup/CursorSetup-x64-3.32.25.exe",
+          "arm64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/win32/arm64/system-setup/CursorSetup-arm64-3.32.25.exe"
+        },
+        "linux": {
+          "x64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/Cursor-3.32.25-x86_64.AppImage",
+          "arm64": "https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/arm64/Cursor-3.32.25-aarch64.AppImage"
+        }
+      }
+    },
+    {
       "version": "3.32.24",
       "date": "2026-12-01",
       "build_id": "35373c21b6adbc9abeeaff77fdc78e2c008ba8a2",
@@ -7336,5 +7356,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-01 13:37:30"
+  "last_updated": "2026-12-02 09:25:51"
 }
